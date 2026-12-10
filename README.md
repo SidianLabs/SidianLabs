@@ -11,8 +11,6 @@ An AI-safety research lab building verifiable boundaries for autonomous agents: 
 
 [sidianlabs.com](https://sidianlabs.com) · [hello@sidianlabs.com](mailto:hello@sidianlabs.com)
 
-## Supported by
-
 <table align="center">
   <tr>
     <th colspan="3"><sub>SPONSORED BY</sub></th>
